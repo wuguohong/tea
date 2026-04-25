@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.dev-server/
+.claude/
+.idea/
+*.local
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
